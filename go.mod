@@ -1,6 +1,6 @@
 module mybili
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/glebarez/sqlite v1.11.0
@@ -8,7 +8,7 @@ require (
 	github.com/joho/godotenv v1.5.1
 	github.com/redis/go-redis/v9 v9.7.3
 	github.com/urfave/cli/v3 v3.14.0
-	golang.org/x/image v0.36.0
+	golang.org/x/image v0.45.0
 	gorm.io/gorm v1.31.2
 )
 
@@ -22,8 +22,8 @@ require (
 	github.com/jinzhu/now v1.1.5 // indirect
 	github.com/mattn/go-isatty v0.0.17 // indirect
 	github.com/remyoudompheng/bigfft v0.0.0-20230129092748-24d4a6f8daec // indirect
-	golang.org/x/sys v0.7.0 // indirect
-	golang.org/x/text v0.34.0 // indirect
+	golang.org/x/sys v0.47.0 // indirect
+	golang.org/x/text v0.41.0 // indirect
 	modernc.org/libc v1.22.5 // indirect
 	modernc.org/mathutil v1.5.0 // indirect
 	modernc.org/memory v1.5.0 // indirect
